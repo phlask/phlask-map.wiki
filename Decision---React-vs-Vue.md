@@ -1,0 +1,1 @@
+A vote was taken as a group to choose to use React or Vue for future development. React won 2-1.
