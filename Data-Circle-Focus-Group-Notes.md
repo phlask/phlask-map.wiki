@@ -20,3 +20,4 @@ What needs to be done:
 * Can we display images for a resource?
 * Right now, every single resource is pulled down to the client. Filtering is currently managed on the client-side, but it would be nice to filter as part of the API call
 * Should we just use MongoDB? Could use Mongo Atlas, or also just move to a real backend and relational database. Could also try Firebase Data Connect, Supabase, etc... lots of options.
+* Civic side - TODO(Aaron): Come up with a list of examples and requests for crowdsourcing and new data sources
