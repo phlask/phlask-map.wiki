@@ -1,3 +1,33 @@
+# 7/16/2024
+
+_Attended by Aaron, Taylor, Cedric, Elise_
+
+Updates from people:
+* The verification UI PR is ready to be reviewed and merged.
+* Filter PR is ready for review?
+
+Discussion points:
+* Created the [Data Circle charter](https://docs.google.com/document/d/1jyeTyIhoSxoVFaL7FzJ-vacAP5pFFpyEAFdKR8FEy9c/edit?usp=sharing)
+* Version 2.0 considerations
+  * How do we want to handle unsure vs open vs restricted?
+  * How do we want to supplement the data in foraging?
+  * Security setup for DBs
+  * How do we want to plan out the verification work?
+
+Verification proposal
+* If the resource is all good - mark it as verified
+* If the resource doesn't exist at all - mark it as inactive
+* If it exists and the resource details are wrong - track the correct information in Slack channel
+  * #phlask_v2_verification
+  * Send along the address and the information to correct
+  * After someone from the data team corrects it in the DB, react with a green checkmark
+* Leaderboard for motivation
+
+Todos:
+- [ ] Write up the process above for others to learn about it, and make the Slack channel
+- [ ] Discuss naming and terminology mismatches between the frontend design and database
+- https://github.com/phlask/phlask-map/issues/478
+
 
 # 6/25/2024
 
