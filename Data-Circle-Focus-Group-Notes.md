@@ -1,3 +1,25 @@
+# 7/17/2024
+
+_Attended by Aaron, Keon, Cedric, Elise_
+
+Updates from people:
+* None... yet
+
+Discussion / Working time notes:
+* For now, foraging data should stay as is... unless we use some approaches to extract info from the description, or get a new dataset, it will be hard to derive additional info like tags and park names.
+* Security rules for Firebase Realtime DBs might not be possible (in the way we want them to work)
+* Conversation topic: moving away from Firebase
+  * Motivation:
+    * Having better control around APIs, DB access, and user accounts
+    * More operations on our data and "backend" features
+    * Two options
+       * Create a dedicated backend server (i.e. Django/Python, Spring Boot, etc...) plus a real SQL/Mongo database
+       * Use a more modern version of Firebase / serverless architectures (i.e. Supabase)
+         * Turned this into a ticket at https://github.com/phlask/phlask-map/issues/499
+* Ticket to be made: we only use the beta database right now, and we should come up with a plan to use the other environments and copy data (?)
+  * Now being tracked in https://github.com/phlask/phlask-map/issues/498
+* (TODO (Aaron)): Create a survey to figure out what we want as part of this dashboard
+
 # 7/16/2024
 
 _Attended by Aaron, Taylor, Cedric, Elise_
