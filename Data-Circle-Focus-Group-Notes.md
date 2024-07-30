@@ -1,3 +1,8 @@
+# 7/30/2024
+
+Quick updates:
+* Requested feature: The ability for a resource to expire at a certain time or have a time frame when something is displayed (this is especially true for food)
+
 # 7/17/2024
 
 _Attended by Aaron, Keon, Cedric, Elise_
