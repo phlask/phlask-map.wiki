@@ -1,3 +1,39 @@
+# 8/6/2024
+
+Attendees: _Taylor, Cedric, Mandy, Aaron_
+
+Updates:
+* Start verifying resources!
+* Opened PR for which DB to use with each environment - https://github.com/phlask/phlask-map/pull/508
+* Map snapping behavior in soon!
+
+Up Next
+* What features do we want in an admin dashboard?
+* What additional data features do we need that's user-facing?
+
+Ideas that come to mind:
+* Better support for the timing of resources? i.e. only during certain times, repeat occurrences, start and end dates.
+* Ability to generate reports for the team/stakeholders?
+   * Total resources
+   * Resources added in the last week/month/year
+   * What types of resources and where are they coming from?
+   * Who is adding resources?
+   * Who verified resources?
+* Verification queue with editing features, a map component, maybe enabled with google street view?
+* Support images again
+* Easily edit the existing data
+* User support
+* Data scraping?
+  * The frequency of scraping is important to consider
+  * We could always have a "SCRAPED_WAITING" sort of flag
+  * This could be a good first one: https://www.sharefoodprogram.org/find-food/
+    * Make a task to extract this and convert to our data format (look at the network for the JSON)
+    * Figure out what data format changes we want to make
+* Analytics (use posthog?) and dashboard
+ 
+Questions for the survey:
+- TBD
+
 # 7/30/2024
 
 Quick updates:
