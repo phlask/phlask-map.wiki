@@ -1,3 +1,7 @@
+# 9/10/2024
+
+* Feature request for the ability to upvote resources without logging in - this should be possible
+
 # 8/6/2024
 
 Attendees: _Taylor, Cedric, Mandy, Aaron_
