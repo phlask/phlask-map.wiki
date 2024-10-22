@@ -1,3 +1,24 @@
+# 10/22/2024
+* Attendees: Aaron, Mandy, Taylor
+* Current update on verifications
+  * 349 total (non-foraging) resources
+  * 118 verified
+  * ~33.8% verified
+  * ~21 bathrooms, we should add ~10 more if possible
+* Migration away from Firebase
+  * Migrate to Supabase - let's sync with Keon to see what the state of the project is
+* Scheduled scraping and updates to our data from verified sources
+  * We need to define a data format for the source to contain whatever info we want to display in the UI (might have to get an answer from the design team)
+  * We need to define a way to identify which resources should be removed and overridden
+    * The update job should first remove all resources that have the designated source. This will be identified via a `schedule_id` field
+  * Where do we want to run this scraping job?
+    * Do we start by just doing it every week at the weekly meeting?
+    * AWS - Lambda function with a time trigger
+  * The actual scraping and inserting part
+    * Make a fake DB (copy of beta) for testing, and also have the lambda function or someone pull down a backup every week?
+    * The inserting code can be copied from Aaron's examples (to be provided)
+    * We can pull directly from the URL here: https://www.sharefoodprogram.org/wp-json/wpgmza/v1/features/base64eJyrVkrLzClJLVKyUqqOUcpNLIjPTIlRsopRMo5R0gEJFGeUFni6FAPFomOBAsmlxSX5uW6ZqTkpELFapVoABaMWvA
+ 
 # 9/10/2024
 
 * Feature request for the ability to upvote resources without logging in - this should be possible
