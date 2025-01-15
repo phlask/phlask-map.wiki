@@ -1,3 +1,15 @@
+# 1/14/2025
+* Attendees: Aaron, Elise, Kevin
+* Updates
+  * 52% verified!
+* Upcoming project to start organizing (in order of importance / near-term prioritization)
+  * Share Food Program scraping - finalize that and have it update the beta site
+  * Support the design team in showing data that was scraped
+  * An admin dashboard for viewing and managing resources (requirement gathering)
+  * Moving away from Firebase (Keon has some existing Supabase setup)
+    * Group pair programming session?
+  * User authentication
+
 # 10/22/2024
 * Attendees: Aaron, Mandy, Taylor
 * Current update on verifications
