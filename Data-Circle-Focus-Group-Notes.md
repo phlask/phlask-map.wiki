@@ -1,3 +1,14 @@
+# 2/11/2025
+* Attendees: Aaron, Elise
+
+* Updates
+  * We are going to deploy and test the Supabase changes (https://github.com/phlask/phlask-map/pull/567)
+  * Elise sent out the message with requests for features
+* Things to do / upcoming
+  * Ability to fill out the contact us form
+  * Doing various testing on the Supabase migration
+  * Starting to think about the dashboard and other 2.1+ data features
+
 # 1/14/2025
 * Attendees: Aaron, Elise, Kevin
 * Updates
