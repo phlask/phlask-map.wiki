@@ -1,3 +1,14 @@
+# 2/25/2025
+* Attendees: Aaron, Elise
+
+* Updates
+  * Supabase changes are now live and are working 🎉 
+* Today's Agenda
+  * Recap of the open issues/efforts
+    * **Next Meeting** - Let's send a message (in  DMs) to the circle conveners to get more feature requests, and then wrap up the core requirements for the first phase of this dashboard.
+  * PostHog setup
+    * Went over the steps in the ticket
+
 # 2/11/2025
 * Attendees: Aaron, Elise
 
