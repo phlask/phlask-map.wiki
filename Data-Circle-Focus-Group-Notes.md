@@ -1,3 +1,17 @@
+# 4/8/2025
+* Attendees: Aaron, Elise
+
+* Updates
+  * PostHog work has been implemented (but still needs to be merged, will sync up with Gabe)
+  * There was a bug reported that has been resolved (https://github.com/phlask/phlask-map/pull/592)
+* Discussion
+  * Need to clean up the document and share around
+  * Can start to implement the admin dashboard page setup and login capability
+  * Will do two learning sessions:
+    * Setting up the custom dashboard (Aaron)
+    * Setting up a dashboard using a tool like Tableau or PowerBI (Elise)
+      * Check out https://supabase.com/dashboard/project/wantycfbnzzocsbthqzs
+
 # 2/25/2025
 * Attendees: Aaron, Elise
 
